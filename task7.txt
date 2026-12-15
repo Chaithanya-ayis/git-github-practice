@@ -1,3 +1,6 @@
 Task 7 - First change
 This line will stay unchanged
 Task 7 - Second change
+
+Task 7 - First separate change
+
