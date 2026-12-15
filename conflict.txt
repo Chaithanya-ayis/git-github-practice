@@ -1,1 +1,1 @@
-Line 1: Feature version
+Line 1: Resolved combined version
