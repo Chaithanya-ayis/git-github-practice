@@ -5,3 +5,4 @@ Task 7 - Second change
 Task 7 - First separate change
 
 Task 7 - Second separate change
+Task 8 - Additional tracked change
